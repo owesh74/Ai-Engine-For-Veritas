@@ -1,0 +1,24 @@
+# --- Core Web Server ---
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.2
+python-multipart==0.0.6
+
+# --- Natural Language Processing (NLP) ---
+# For semantic similarity and technical verification
+sentence-transformers==2.2.2
+torch==2.1.1
+numpy==1.26.2
+
+# --- Computer Vision & Behavioral Analysis ---
+# Using headless to avoid GUI library errors on hosting platforms
+opencv-python-headless==4.8.1.78
+deepface==0.0.79
+tf-keras==2.15.0
+tensorflow-cpu==2.15.0  # CPU version is lighter for hosting
+mediapipe==0.10.8
+
+# --- Utilities ---
+axios-python-compatible  # Optional helper
+python-dotenv==1.0.0
+requests==2.31.0

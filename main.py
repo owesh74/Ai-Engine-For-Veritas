@@ -8,7 +8,6 @@ from sentence_transformers import SentenceTransformer, util
 from deepface import DeepFace
 
 
-
 app = FastAPI()
 
 # --- 1. CONFIGURATION & CORS ---
